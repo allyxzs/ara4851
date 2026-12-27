@@ -1,0 +1,10 @@
+name: ara4851
+version: 0.1.0
+authors:
+  - allyxzs
+description: "Uniforms & Workwear Organizer — uniforms & workwear organizer with cards, collections, records and shared responsibilities (ARA 4851, Crystal, local-first, EN/PT/ES)"
+license: MIT
+crystal: ">= 1.10.0"
+targets:
+  ara4851:
+    main: src/main.cr
